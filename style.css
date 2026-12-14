@@ -1,0 +1,57 @@
+body {
+ font-family: Arial, Helvetica, sans-serif;
+ background-color: rgb(230, 230, 250);
+ margin: 0;
+ padding: 20px;
+}
+
+.container{
+    width: 350px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px gray; 
+}
+
+h2{
+    text-align: center;
+    color: purple;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 9px;
+    margin-top: 5px; 
+    border: 1px solid gray;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.gender{
+    margin-top: 10px;
+}
+
+.gender input{
+    width: auto;
+}
+
+textarea{
+    height: 70px;
+}
+
+button{
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color:plum;
+    color:white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: darkmagenta;
+}
+
